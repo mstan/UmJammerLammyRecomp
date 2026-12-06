@@ -17,8 +17,8 @@ cmake_args = [
     "-DPSX_SDL_BACKEND=SDL3",
     "-DPSX_ENABLE_VULKAN=OFF",
     "-DPSX_NETPLAY=OFF",
-    "-DPSX_EXECUTION_PROFILE=ENHANCED",
-    "-DPSX_NATIVE_KERNEL=OFF",
+
+
 ]
 regenerate = true
 
@@ -26,8 +26,7 @@ regenerate = true
 mode = "none"
 
 [overlay_toolchain]
-# Preserve the original release fallback for uncached executable ranges.
-ship = true
+ship = false
 
 [payload]
 start_here = "packaging/release/START_HERE.txt"
@@ -42,8 +41,11 @@ files = [
 ]
 
 [linux]
-app_run = "packaging/linux/AppRun"
 desktop_file = "packaging/linux/io.github.mstan.UmJammerLammyRecomp.desktop"
 icon = "launcher_assets/img/boxart.tga"
 payload_dir = "ujl"
 env_prefix = "LAMMY_RECOMP"
+
+[diagnostics]
+game_id = "SCUS-94448"
+package_id = "scus-94448.diagnostics"

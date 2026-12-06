@@ -1,19 +1,11 @@
-Um Jammer Lammy Recompiled @VERSION@
+Um Jammer Lammy 0.1.2
 
-Run Um_Jammer_Lammy_Recompiled.exe on Windows, or the AppImage on Linux.
-Choose your own US SCUS-94448 disc CUE, keeping its original BIN beside it.
-The native runtime starts from your disc without requiring a retail BIOS.
+Launch Um_Jammer_Lammy_Recompiled on Windows, or the AppImage on Linux, and choose your
+legally owned Um Jammer Lammy disc when prompted. No game disc or retail BIOS
+image is included. OpenBIOS is bundled.
 
-Internal resolution defaults to 4x. Change Settings > Graphics > Resolution
-scale to choose a saved scale; 1x uses native resolution. Adaptive Widescreen
-and title-owned Fast Resource Loading retain their existing defaults in Mods.
-Generic CD Speed and Fast Loading packages are not shipped.
+Use the launcher to configure controls and mods. Internal Resolution starts
+at 4x on a fresh profile; its 1x through 32x choices remain subject to your
+GPU's texture and memory limits. Existing saved choices remain yours.
 
-Rhythm Timing Assist remains optional and OFF by default. Enable it in Mods
-only if wanted; the original timing and scoring remain available. The audio
-buffer target is 60 ms. Adjust timing compensation to your own display/audio.
-Preserve your native memory cards in saves and your existing personal settings.
-
-The fresh profile-training boot is a build step, not new gameplay/audio or
-per-title performance qualification. Complete stage/duet/PaRappa-mode coverage
-is not claimed. See README and release notes for the retained preview scope.
+Keep your native memory cards and settings when updating the application.
