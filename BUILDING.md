@@ -34,11 +34,11 @@ original boot EXE and runs the selective PGO build phases with a private muted
 boot and normal shutdown. Profiles are build inputs, not gameplay qualification.
 
 ```powershell
-Shared developer entry: `python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN`.
+python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN
 ```
 
 ```sh
-Shared developer entry: `python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN`.
+python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN
 ```
 
 The channel is required. Each invocation uses its own short build/profile
