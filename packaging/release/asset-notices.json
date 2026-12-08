@@ -1,0 +1,22 @@
+{
+  "5ce7bf76a224316117f5372a484c98b68cf4425947c3d87c871f6af744f89c42": {
+    "component": "Project documentation screenshots",
+    "upstream": "https://github.com/mstan/UmJammerLammyRecomp/tree/5a174ca42b24328e6075f3f1011c42bfb2d435e0/.github/screenshots",
+    "notices": [
+      {
+        "file": "ARTWORK-NOTICES.txt",
+        "sha256": "4582b634c431fb20841b249ef2aff1903413de664ce15feda706462a7663fe1e"
+      }
+    ]
+  },
+  "40bfa5eb4c2af8c9961f90accc8bfae0915a3069b8197f30f45a04d17ff72826": {
+    "component": "Project documentation screenshots",
+    "upstream": "https://github.com/mstan/UmJammerLammyRecomp/tree/5a174ca42b24328e6075f3f1011c42bfb2d435e0/.github/screenshots",
+    "notices": [
+      {
+        "file": "ARTWORK-NOTICES.txt",
+        "sha256": "4582b634c431fb20841b249ef2aff1903413de664ce15feda706462a7663fe1e"
+      }
+    ]
+  }
+}
