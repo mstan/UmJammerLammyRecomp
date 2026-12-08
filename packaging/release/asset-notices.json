@@ -5,7 +5,7 @@
     "notices": [
       {
         "file": "ARTWORK-NOTICES.txt",
-        "sha256": "4582b634c431fb20841b249ef2aff1903413de664ce15feda706462a7663fe1e"
+        "sha256": "c25d88dfff39484b3c2122b49525c8a3194b2dcc36ef0c94658929af2bb452e3"
       }
     ]
   },
@@ -15,7 +15,17 @@
     "notices": [
       {
         "file": "ARTWORK-NOTICES.txt",
-        "sha256": "4582b634c431fb20841b249ef2aff1903413de664ce15feda706462a7663fe1e"
+        "sha256": "c25d88dfff39484b3c2122b49525c8a3194b2dcc36ef0c94658929af2bb452e3"
+      }
+    ]
+  },
+  "7b8532a85dbc5d66837eb0c973cbed473859e3e2fbdad3f41df079f13d281f8f": {
+    "component": "Original release cover art",
+    "upstream": "https://github.com/libretro-thumbnails/libretro-thumbnails",
+    "notices": [
+      {
+        "file": "ARTWORK-NOTICES.txt",
+        "sha256": "c25d88dfff39484b3c2122b49525c8a3194b2dcc36ef0c94658929af2bb452e3"
       }
     ]
   }
