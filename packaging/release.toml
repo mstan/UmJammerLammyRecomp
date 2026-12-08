@@ -47,5 +47,6 @@ payload_dir = "ujl"
 env_prefix = "LAMMY_RECOMP"
 
 [diagnostics]
+allow_hd_textures = true
 game_id = "SCUS-94448"
 package_id = "scus-94448.diagnostics"
